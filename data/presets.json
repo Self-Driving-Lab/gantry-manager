@@ -5,6 +5,7 @@
   ],
   "gantry_source": "lab",
   "gantry_address": "127.0.0.1:8100",
+  "scheduler_address": "127.0.0.1:8200",
   "gantry_home": [
     0.0,
     0.0
@@ -26,14 +27,14 @@
     {
       "name": "shelf",
       "address": "",
-      "x": 504.0,
-      "y": 238.0
+      "x": 534.8,
+      "y": 299.7
     },
     {
       "name": "experiment_a",
       "address": "127.0.0.1:8001",
-      "x": 510.0,
-      "y": 762.0
+      "x": 499.7,
+      "y": 765.4
     },
     {
       "name": "experiment_b",
